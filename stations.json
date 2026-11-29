@@ -155,8 +155,7 @@
     "streamUrl": "https://medinafm.ice.infomaniak.ch/medinafm-64.mp3",
     "logoUrl": "https://static.mytuner.mobi/media/tvos_radios/a2zAnuUzNF.png",
     "genre": "General",
-    "bitrate": 64,
-    "offline": true
+    "bitrate": 64
   },
   {
     "name": "Radio Orient",
