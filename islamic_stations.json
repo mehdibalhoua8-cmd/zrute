@@ -571,7 +571,8 @@
     "streamUrl": "https://backup.qurango.net/radio/ibrahim_aldosari",
     "logoUrl": "https://i1.sndcdn.com/artworks-000371141559-wxhkf5-t500x500.jpg",
     "genre": "Religious",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "جمعان العصيمي",
@@ -746,8 +747,7 @@
     "streamUrl": "https://backup.qurango.net/radio/abdullah_almousa",
     "logoUrl": "https://i1.sndcdn.com/artworks-000371141559-wxhkf5-t500x500.jpg",
     "genre": "Religious",
-    "bitrate": 128,
-    "offline": true
+    "bitrate": 128
   },
   {
     "name": "عبدالله الخلف",
@@ -789,7 +789,8 @@
     "streamUrl": "https://backup.qurango.net/radio/ayyoub2",
     "logoUrl": "https://i1.sndcdn.com/artworks-000371141559-wxhkf5-t500x500.jpg",
     "genre": "Religious",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "أحمد ديبان",
@@ -978,7 +979,8 @@
     "streamUrl": "https://backup.qurango.net/radio/translation_quran_Russia",
     "logoUrl": "https://i1.sndcdn.com/artworks-000371141559-wxhkf5-t500x500.jpg",
     "genre": "Religious",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "ترجمة معاني القرآن باللغة الصينية",
