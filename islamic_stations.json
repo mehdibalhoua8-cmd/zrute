@@ -438,7 +438,8 @@
     "streamUrl": "https://backup.qurango.net/radio/mohammad_saleh_alim_shah",
     "logoUrl": "https://i1.sndcdn.com/artworks-000371141559-wxhkf5-t500x500.jpg",
     "genre": "Religious",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "محمد جبريل",
@@ -571,8 +572,7 @@
     "streamUrl": "https://backup.qurango.net/radio/ibrahim_aldosari",
     "logoUrl": "https://i1.sndcdn.com/artworks-000371141559-wxhkf5-t500x500.jpg",
     "genre": "Religious",
-    "bitrate": 128,
-    "offline": true
+    "bitrate": 128
   },
   {
     "name": "جمعان العصيمي",
@@ -789,8 +789,7 @@
     "streamUrl": "https://backup.qurango.net/radio/ayyoub2",
     "logoUrl": "https://i1.sndcdn.com/artworks-000371141559-wxhkf5-t500x500.jpg",
     "genre": "Religious",
-    "bitrate": 128,
-    "offline": true
+    "bitrate": 128
   },
   {
     "name": "أحمد ديبان",
@@ -881,7 +880,8 @@
     "streamUrl": "https://backup.qurango.net/radio/alaikhtiarat_alfiqhayh_bin_baz",
     "logoUrl": "https://i1.sndcdn.com/artworks-000371141559-wxhkf5-t500x500.jpg",
     "genre": "Religious",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "تفسير القران الكريم-الخلاصة من تفسير الطبري",
@@ -979,8 +979,7 @@
     "streamUrl": "https://backup.qurango.net/radio/translation_quran_Russia",
     "logoUrl": "https://i1.sndcdn.com/artworks-000371141559-wxhkf5-t500x500.jpg",
     "genre": "Religious",
-    "bitrate": 128,
-    "offline": true
+    "bitrate": 128
   },
   {
     "name": "ترجمة معاني القرآن باللغة الصينية",
@@ -994,7 +993,8 @@
     "streamUrl": "https://backup.qurango.net/radio/translation_quran_farsi",
     "logoUrl": "https://i1.sndcdn.com/artworks-000371141559-wxhkf5-t500x500.jpg",
     "genre": "Religious",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "ترجمة معاني القرآن باللغة الفرنسية",
