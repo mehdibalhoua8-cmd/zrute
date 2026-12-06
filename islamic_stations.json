@@ -949,8 +949,7 @@
     "streamUrl": "https://backup.qurango.net/radio/translation_quran_english_walk_basit",
     "logoUrl": "https://i1.sndcdn.com/artworks-000371141559-wxhkf5-t500x500.jpg",
     "genre": "Religious",
-    "bitrate": 128,
-    "offline": true
+    "bitrate": 128
   },
   {
     "name": "ترجمة معاني القرآن باللغة البرتغالية",
