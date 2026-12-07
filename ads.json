@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "nativeEnabled": true,
+  "nativeEvery": 9,
+  "nativeSpacingExperiment": true,
+  "bannerEnabled": false,
+  "playerBannerEnabled": true
+}
