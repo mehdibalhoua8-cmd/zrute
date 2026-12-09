@@ -281,7 +281,7 @@
     "streamUrl": "https://listen-funkids.sharp-stream.com/funkidsjunior.aac?platform=3p_agg_02",
     "logoUrl": "https://static2.mytuner.mobi/media/tvos_radios/274/fun-kids-junior.ee8d07b3.jpg",
     "genre": "Music",
-    "bitrate": 63
+    "bitrate": 64
   },
   {
     "name": "Hashtag Radio",
@@ -302,7 +302,8 @@
     "streamUrl": "https://radio.yabiladi.com:8102/;stream.mp3",
     "logoUrl": "https://radioenlignefrance.com/storage/radios/9271/75201/conversions/4e6IqriNP25zcUL16lEA3c8eHMMDcq-metaY2hhYWJpLmpwZw==--lg.webp",
     "genre": "Music",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "Hit Radio MARRUECOS ESPAÑA",
@@ -898,7 +899,8 @@
     "streamUrl": "https://radio.yabiladi.com:9102/;",
     "logoUrl": "https://static.yabiladi.com/images/logo_facebook.png",
     "genre": "Music",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "Radio Samaa",
