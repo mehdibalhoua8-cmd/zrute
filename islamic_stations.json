@@ -284,7 +284,8 @@
     "streamUrl": "https://backup.qurango.net/radio/abdulhadi_kanakeri",
     "logoUrl": "https://i1.sndcdn.com/artworks-000371141559-wxhkf5-t500x500.jpg",
     "genre": "Religious",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "عبدالودود حنيف",
