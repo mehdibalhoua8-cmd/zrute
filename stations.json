@@ -33,6 +33,13 @@
     "genre": "General",
     "bitrate": 128
   },
+     {
+    "name": "Adwaa FM 2",
+    "streamUrl": "https://stream-162.zeno.fm/vrrtqsh0x1zuv?zs=joeG2XcuQPuXmfL297gY7g",
+    "logoUrl": "https://cdn.radoxo.com/images/morocco/adwaafm-2.webp?v=1791194402",
+    "genre": "Religious",
+    "bitrate": 128
+  },
    {
     "name": "Adwaa FM 3",
     "streamUrl": "https://stream-156.zeno.fm/x4451xh0x1zuv?zs=TWkFlWltRHiA9v2JritlVg",
@@ -40,13 +47,7 @@
     "genre": "Music",
     "bitrate": 128
   },
-    {
-    "name": "Adwaa FM 2",
-    "streamUrl": "https://stream-162.zeno.fm/vrrtqsh0x1zuv?zs=joeG2XcuQPuXmfL297gY7g",
-    "logoUrl": "https://cdn.radoxo.com/images/morocco/adwaafm-2.webp?v=1791194402",
-    "genre": "Religious",
-    "bitrate": 128
-  },
+ 
   {
     "name": "Aswat",
     "streamUrl": "https://aswat.ice.infomaniak.ch/aswat-high.mp3",
