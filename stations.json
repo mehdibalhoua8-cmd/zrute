@@ -104,6 +104,20 @@
     "bitrate": 128
   },
   {
+    "name": "R212 Radio",
+    "streamUrl": "https://listen.radioking.com/radio/330070/stream/390475",
+    "logoUrl": "https://image.radioking.io/radios/330070/logo/b26ea79a-be52-4c20-b42e-45c4d87ae56a.png",
+    "genre": "General",
+    "bitrate": 128
+  },
+   {
+    "name": "Morocco English Radio",
+    "streamUrl": "https://stream.zeno.fm/g99hdx8hwa0uv",
+    "logoUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQxDGh3B6SEwaGh-MtopisieTsu8AUqoFPjBdZ59Rbz0D1fsy7F",
+    "genre": "General",
+    "bitrate": 128
+  },
+  {
     "name": "MFM Radio",
     "streamUrl": "https://a5.asurahosting.com:7980/radio.mp3",
     "logoUrl": "https://static.mytuner.mobi/media/tvos_radios/099/mfm-radio-mfm-rdyw.9fbb148a.png",
