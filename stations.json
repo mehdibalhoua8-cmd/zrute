@@ -409,6 +409,13 @@
     "genre": "Music",
     "bitrate": 128
   },
+    {
+    "name": "OndExpat Radio",
+    "streamUrl": "https://ecmanager3.pro-fhi.net:1870/stream",
+    "logoUrl": "https://cdn-profiles.tunein.com/s348961/images/logog.jpg",
+    "genre": "General",
+    "bitrate": 128
+  },
   {
     "name": "Medi 1 Nayda",
     "streamUrl": "https://cdn.live.easybroadcast.io/medi1radio/Nayda",
