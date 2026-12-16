@@ -508,8 +508,7 @@
     "streamUrl": "https://backup.qurango.net/radio/mustafa_raad_alazawy",
     "logoUrl": "https://i1.sndcdn.com/artworks-000371141559-wxhkf5-t500x500.jpg",
     "genre": "Religious",
-    "bitrate": 128,
-    "offline": true
+    "bitrate": 128
   },
   {
     "name": "مفتاح السلطني",
@@ -796,8 +795,7 @@
     "streamUrl": "https://backup.qurango.net/radio/ahmad_deban",
     "logoUrl": "https://i1.sndcdn.com/artworks-000371141559-wxhkf5-t500x500.jpg",
     "genre": "Religious",
-    "bitrate": 128,
-    "offline": true
+    "bitrate": 128
   },
   {
     "name": "أذاعة محمد أبوسنينة",
@@ -846,8 +844,7 @@
     "streamUrl": "https://backup.qurango.net/radio/mukhtasartafsir",
     "logoUrl": "https://i1.sndcdn.com/artworks-000371141559-wxhkf5-t500x500.jpg",
     "genre": "Religious",
-    "bitrate": 128,
-    "offline": true
+    "bitrate": 128
   },
   {
     "name": "أذكار الصباح",

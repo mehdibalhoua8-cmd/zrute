@@ -112,10 +112,8 @@
     "lastOk": "2026-12-16"
   },
   "stations.json:Radio Plus": {
-    "fails": 1,
-    "lastOk": "2026-12-14",
-    "lastError": "network: EAI_AGAIN",
-    "lastCheck": "2026-12-16"
+    "fails": 0,
+    "lastOk": "2026-12-16"
   },
   "stations.json:Radio Soleil": {
     "fails": 0,
@@ -246,10 +244,8 @@
     "lastOk": "2026-12-16"
   },
   "stations.json:Medina Amazigh": {
-    "fails": 5,
-    "lastOk": "2026-12-10",
-    "lastError": "network: EAI_AGAIN",
-    "lastCheck": "2026-12-16"
+    "fails": 0,
+    "lastOk": "2026-12-16"
   },
   "stations.json:Ma vie Que j'adore": {
     "fails": 0,
@@ -284,8 +280,10 @@
     "lastOk": "2026-12-16"
   },
   "stations.json:Medina Tarab": {
-    "fails": 0,
-    "lastOk": "2026-12-16"
+    "fails": 1,
+    "lastOk": "2026-12-16",
+    "lastError": "network: EAI_AGAIN",
+    "lastCheck": "2026-12-16"
   },
   "stations.json:Ness Radio": {
     "fails": 0,
@@ -690,10 +688,8 @@
     "lastOk": "2026-12-16"
   },
   "islamic_stations.json:نعمة الحسان": {
-    "fails": 1,
-    "lastOk": "2026-12-14",
-    "lastError": "HTTP 500",
-    "lastCheck": "2026-12-16"
+    "fails": 0,
+    "lastOk": "2026-12-16"
   },
   "islamic_stations.json:نبيل الرفاعي": {
     "fails": 0,
@@ -768,10 +764,8 @@
     "lastOk": "2026-12-16"
   },
   "islamic_stations.json:محمود علي البنا": {
-    "fails": 1,
-    "lastOk": "2026-12-14",
-    "lastError": "HTTP 500",
-    "lastCheck": "2026-12-16"
+    "fails": 0,
+    "lastOk": "2026-12-16"
   },
   "islamic_stations.json:مصطفى إسماعيل": {
     "fails": 0,
@@ -782,52 +776,40 @@
     "lastOk": "2026-12-16"
   },
   "islamic_stations.json:مصطفى رعد العزاوي": {
-    "fails": 2,
-    "lastOk": "2026-12-13",
-    "lastError": "HTTP 500",
-    "lastCheck": "2026-12-16"
+    "fails": 0,
+    "lastOk": "2026-12-16"
   },
   "islamic_stations.json:مشاري العفاسي": {
     "fails": 0,
     "lastOk": "2026-12-16"
   },
   "islamic_stations.json:مفتاح السلطني": {
-    "fails": 1,
-    "lastOk": "2026-12-14",
-    "lastError": "HTTP 500",
-    "lastCheck": "2026-12-16"
+    "fails": 0,
+    "lastOk": "2026-12-16"
   },
   "islamic_stations.json:ماهر شخاشيرو": {
     "fails": 0,
     "lastOk": "2026-12-16"
   },
   "islamic_stations.json:محمود الشيمي": {
-    "fails": 1,
-    "lastOk": "2026-12-14",
-    "lastError": "HTTP 500",
-    "lastCheck": "2026-12-16"
+    "fails": 0,
+    "lastOk": "2026-12-16"
   },
   "islamic_stations.json:خالد المهنا": {
-    "fails": 1,
-    "lastOk": "2026-12-14",
-    "lastError": "HTTP 500",
-    "lastCheck": "2026-12-16"
+    "fails": 0,
+    "lastOk": "2026-12-16"
   },
   "islamic_stations.json:عادل الكلباني": {
     "fails": 0,
     "lastOk": "2026-12-16"
   },
   "islamic_stations.json:موسى بلال": {
-    "fails": 1,
-    "lastOk": "2026-12-14",
-    "lastError": "HTTP 500",
-    "lastCheck": "2026-12-16"
+    "fails": 0,
+    "lastOk": "2026-12-16"
   },
   "islamic_stations.json:حاتم فريد الواعر": {
-    "fails": 1,
-    "lastOk": "2026-12-14",
-    "lastError": "HTTP 500",
-    "lastCheck": "2026-12-16"
+    "fails": 0,
+    "lastOk": "2026-12-16"
   },
   "islamic_stations.json:محمود الرفاعي": {
     "fails": 0,
@@ -842,16 +824,12 @@
     "lastOk": "2026-12-16"
   },
   "islamic_stations.json:معيض الحارثي": {
-    "fails": 1,
-    "lastOk": "2026-12-14",
-    "lastError": "HTTP 500",
-    "lastCheck": "2026-12-16"
+    "fails": 0,
+    "lastOk": "2026-12-16"
   },
   "islamic_stations.json:ابراهيم الدوسري": {
-    "fails": 1,
-    "lastOk": "2026-12-14",
-    "lastError": "HTTP 500",
-    "lastCheck": "2026-12-16"
+    "fails": 0,
+    "lastOk": "2026-12-16"
   },
   "islamic_stations.json:محمد رشاد الشريف": {
     "fails": 0,
@@ -866,10 +844,8 @@
     "lastOk": "2026-12-16"
   },
   "islamic_stations.json:أحمد الطرابلسي": {
-    "fails": 1,
-    "lastOk": "2026-12-14",
-    "lastError": "HTTP 500",
-    "lastCheck": "2026-12-16"
+    "fails": 0,
+    "lastOk": "2026-12-16"
   },
   "islamic_stations.json:محمد عثمان خان": {
     "fails": 0,
@@ -924,20 +900,16 @@
     "lastOk": "2026-12-16"
   },
   "islamic_stations.json:خالد الجليل": {
-    "fails": 1,
-    "lastOk": "2026-12-14",
-    "lastError": "HTTP 500",
-    "lastCheck": "2026-12-16"
+    "fails": 0,
+    "lastOk": "2026-12-16"
   },
   "islamic_stations.json:ناصر الماجد": {
     "fails": 0,
     "lastOk": "2026-12-16"
   },
   "islamic_stations.json:هيثم الجدعاني": {
-    "fails": 1,
-    "lastOk": "2026-12-14",
-    "lastError": "HTTP 500",
-    "lastCheck": "2026-12-16"
+    "fails": 0,
+    "lastOk": "2026-12-16"
   },
   "islamic_stations.json:أحمد خليل شاهين": {
     "fails": 0,
@@ -972,10 +944,8 @@
     "lastOk": "2026-12-16"
   },
   "islamic_stations.json:أحمد ديبان": {
-    "fails": 2,
-    "lastOk": "2026-12-13",
-    "lastError": "HTTP 500",
-    "lastCheck": "2026-12-16"
+    "fails": 0,
+    "lastOk": "2026-12-16"
   },
   "islamic_stations.json:أذاعة محمد أبوسنينة": {
     "fails": 0,
@@ -990,10 +960,8 @@
     "lastOk": "2026-12-16"
   },
   "islamic_stations.json:عبدالعزيز سحيم": {
-    "fails": 1,
-    "lastOk": "2026-12-14",
-    "lastError": "HTTP 500",
-    "lastCheck": "2026-12-16"
+    "fails": 0,
+    "lastOk": "2026-12-16"
   },
   "islamic_stations.json:آيات السكينة": {
     "fails": 0,
@@ -1004,10 +972,8 @@
     "lastOk": "2026-12-16"
   },
   "islamic_stations.json:المختصر في تفسير القرآن الكريم": {
-    "fails": 2,
-    "lastOk": "2026-12-13",
-    "lastError": "HTTP 500",
-    "lastCheck": "2026-12-16"
+    "fails": 0,
+    "lastOk": "2026-12-16"
   },
   "islamic_stations.json:أذكار المساء": {
     "fails": 0,
@@ -1038,10 +1004,8 @@
     "lastOk": "2026-12-16"
   },
   "islamic_stations.json:ترجمة معاني القرآن باللغة الأوردية - عبدالباسط عبدالصمد": {
-    "fails": 1,
-    "lastOk": "2026-12-14",
-    "lastError": "HTTP 500",
-    "lastCheck": "2026-12-16"
+    "fails": 0,
+    "lastOk": "2026-12-16"
   },
   "islamic_stations.json:ترجمة معاني القرآن باللغة الأسبانية": {
     "fails": 0,
@@ -1072,10 +1036,8 @@
     "lastOk": "2026-12-16"
   },
   "islamic_stations.json:ترجمة معاني القرآن باللغة الإنجليزية -ترجمة والك-": {
-    "fails": 1,
-    "lastOk": "2026-12-14",
-    "lastError": "HTTP 500",
-    "lastCheck": "2026-12-16"
+    "fails": 0,
+    "lastOk": "2026-12-16"
   },
   "islamic_stations.json:ترجمة معاني القرآن باللغة البوسنية": {
     "fails": 0,
@@ -1112,16 +1074,12 @@
     "lastOk": "2026-12-16"
   },
   "islamic_stations.json:ترجمة معاني القرآن باللغة المجرية": {
-    "fails": 1,
-    "lastOk": "2026-12-14",
-    "lastError": "HTTP 500",
-    "lastCheck": "2026-12-16"
+    "fails": 0,
+    "lastOk": "2026-12-16"
   },
   "islamic_stations.json:ترجمة معاني القرآن باللغة اليونانية": {
-    "fails": 1,
-    "lastOk": "2026-12-14",
-    "lastError": "HTTP 500",
-    "lastCheck": "2026-12-16"
+    "fails": 0,
+    "lastOk": "2026-12-16"
   },
   "islamic_stations.json:فضل شهر رمضان": {
     "fails": 0,
