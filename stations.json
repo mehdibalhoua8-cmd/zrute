@@ -108,9 +108,9 @@
     "streamUrl": "https://listen.radioking.com/radio/330070/stream/390475",
     "logoUrl": "https://image.radioking.io/radios/330070/logo/b26ea79a-be52-4c20-b42e-45c4d87ae56a.png",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 192
   },
-   {
+  {
     "name": "Morocco English",
     "streamUrl": "https://stream.zeno.fm/g99hdx8hwa0uv",
     "logoUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQxDGh3B6SEwaGh-MtopisieTsu8AUqoFPjBdZ59Rbz0D1fsy7F",
@@ -409,12 +409,12 @@
     "genre": "Music",
     "bitrate": 128
   },
-    {
+  {
     "name": "OndExpat Radio",
     "streamUrl": "https://ecmanager3.pro-fhi.net:1870/stream",
     "logoUrl": "https://cdn-profiles.tunein.com/s348961/images/logog.jpg",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 320
   },
   {
     "name": "Medi 1 Nayda",
