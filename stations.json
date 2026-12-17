@@ -463,7 +463,8 @@
     "streamUrl": "https://medinatarab.ice.infomaniak.ch/medinatarab-128.mp3",
     "logoUrl": "https://api.medinafm.ma/uploads/f0b5829f-c5ed-4acc-a775-d921ecd2edc7.png",
     "genre": "Music",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "Musique Beldi",
