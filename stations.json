@@ -298,6 +298,13 @@
     "bitrate": 320
   },
   {
+    "name": "Hotmix Medina",
+    "streamUrl": "https://streaming.hotmixradio.com/hotmix-medina-en-mp3?provider=radiobrowser",
+    "logoUrl": "https://cdn.hotmixradio.com/hotmix-medina-en-mp3.jpg",
+    "genre": "Music",
+    "bitrate": 128
+  },
+  {
     "name": "Chillout Vibes",
     "streamUrl": "https://chillout.streeemer.com/listen/chillout/radio.mp3",
     "logoUrl": "https://static.mytuner.mobi/media/tvos_radios/004/chillout-vibes.c101d07e.png",
