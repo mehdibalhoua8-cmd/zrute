@@ -231,7 +231,8 @@
     "streamUrl": "https://radio.yabiladi.com:8002/;",
     "logoUrl": "https://cdn.radoxo.com/images/morocco/radio-yabiladi.png",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "RFI Monde",
